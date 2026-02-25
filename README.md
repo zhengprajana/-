@@ -1,11 +1,39 @@
-<div align="center">
+# ChromaVision - 色彩敏感度挑战
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+面向艺术生的专业色彩敏感度测试游戏，挑战你的视觉极限。
 
-  <h1>Built with AI Studio</h2>
+## 功能特点
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **5x5 专业网格**：基于 HSL 色彩模型的动态色块生成。
+- **动态难度**：色彩差异随得分增加而减小（20% -> 1%）。
+- **实时统计**：得分、倒计时（带奖励/惩罚机制）及最高分记录。
+- **响应式设计**：完美适配手机与电脑。
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 技术栈
 
-</div>
+- **React 19**
+- **Vite**
+- **Tailwind CSS 4**
+- **Motion** (动画)
+- **Lucide React** (图标)
+
+## 本地开发
+
+1. 安装依赖：
+   ```bash
+   npm install
+   ```
+
+2. 启动开发服务器：
+   ```bash
+   npm run dev
+   ```
+
+3. 构建生产版本：
+   ```bash
+   npm run build
+   ```
+
+## 部署到 Vercel
+
+本项目已包含 `vercel.json` 配置文件，支持 SPA 路由。直接在 Vercel 控制台导入 GitHub 仓库即可完成部署。
